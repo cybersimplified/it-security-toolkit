@@ -64,3 +64,13 @@ Issues and pull requests are welcome. Please keep scripts read-only, dependency-
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## Support & Tips
+
+If this open-source work is useful to you, you can support it:
+
+- GitHub Sponsors: https://github.com/sponsors/cybersimplified
+- Buy Me a Coffee: https://buymeacoffee.com/nullnoob
+- Base / ETH (USDC / ETH) tips: `0x2F302eF0f38771854b1519b580d50a0437775809` (`npbar.cb.id`) — please double-check the network before sending (intended for **Base**).
+
+Thank you for the support!
